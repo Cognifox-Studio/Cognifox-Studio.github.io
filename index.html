@@ -4,25 +4,82 @@
   <meta charset="utf-8">
   <meta name="google-site-verification" content="2rJlTSJRrkyntHSoLHWbnwkhYhkkMSF_bdxaxwYOXBQ" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cognifox Studio</title>
-  <meta name="description" content="Cognifox Studio is an independent game studio. Maker of Idle Party, an idle RPG for Android.">
-  <style>
-    body { margin: 0; font-family: system-ui, sans-serif; background: #16131c; color: #f2eee6; line-height: 1.6; }
-    main { max-width: 34rem; margin: 0 auto; padding: 3rem 1.25rem; text-align: center; }
-    img { width: 128px; height: 128px; border-radius: 24px; }
-    a.button { display: inline-block; margin-top: 1rem; padding: .75rem 1.5rem; border-radius: 8px; background: #f0a830; color: #16131c; font-weight: 700; text-decoration: none; }
-    footer { margin-top: 3rem; opacity: .6; font-size: .85rem; }
-  </style>
+  <title>Idle Party: a portrait idle RPG for Android</title>
+  <meta name="description" content="Idle Party is a free portrait idle RPG for Android. Your party keeps fighting while the app is closed. By Cognifox Studio.">
+  <link rel="icon" type="image/webp" href="assets/icon-256.webp">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Idle Party">
+  <meta property="og:title" content="Idle Party: a portrait idle RPG for Android">
+  <meta property="og:description" content="Idle Party is a free portrait idle RPG for Android. Your party keeps fighting while the app is closed. By Cognifox Studio.">
+  <meta property="og:image" content="https://cognifox-studio.github.io/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Idle Party: pixel art of the four heroes walking toward a glowing golden passage in a torchlit cave">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <h1>Cognifox Studio</h1>
-    <p>An independent game studio making games for Android.</p>
-    <img src="icon.png" alt="Idle Party app icon">
-    <h2>Idle Party</h2>
-    <p>A portrait idle RPG. Your party walks real dungeon floors and keeps fighting while the app is closed. Come back to collect gold and loot, gear up your heroes and push deeper into fifteen caves.</p>
-    <a class="button" href="https://play.google.com/store/apps/details?id=com.idleparty.app">Get it on Google Play</a>
-    <footer>&copy; 2026 Cognifox Studio</footer>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="assets/icon-256.webp" alt="" width="36" height="36"><span>Idle Party</span></a>
+    <nav><a href="index.html" aria-current="page">Home</a><a href="news.html">News</a><a href="patch-notes.html">Patch notes</a><a href="roadmap.html">Roadmap</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
+  </header>
+  <main class="home">
+    <section class="hero hero-split hero-art">
+      <img class="hero-bg hero-still" src="assets/hero-portal.webp" alt="Pixel art of the four heroes walking through a torchlit cave toward a glowing golden passage" width="1200" height="675" fetchpriority="high" decoding="async">
+      <video class="hero-bg hero-motion" autoplay muted loop playsinline preload="metadata" poster="assets/hero-portal.webp" aria-hidden="true" tabindex="-1" width="848" height="480"><source src="assets/hero-loop.mp4" type="video/mp4"></video>
+      <div class="hero-copy">
+      <img class="icon" src="assets/icon-256.webp" alt="Idle Party app icon" width="128" height="128">
+      <h1>Idle Party</h1>
+      <p class="tag">A portrait idle RPG for Android.</p>
+      <p>Your party walks real dungeon floors and keeps fighting while the app is closed. Come back to collect gold and loot, gear up your heroes and push deeper into fifteen caves.</p>
+      <a class="button" href="https://play.google.com/store/apps/details?id=com.idleparty.app">Get it on Google Play</a>
+      <p class="small">Free to play. Single-player. No Idle Party account needed.</p>
+      </div>
+    </section>
+    <section class="screens">
+      <h2>Screenshots</h2>
+      <div class="gallery">
+      <figure class="phone">
+        <div class="phone-frame"><img src="assets/shot-boss-fight.webp" alt="Boss fight against the Crystal Warden in Crystal Warden cave" width="540" height="810" loading="lazy" decoding="async"></div>
+        <figcaption>YOUR PARTY FIGHTS ON ITS OWN</figcaption>
+      </figure>
+      <figure class="phone">
+        <div class="phone-frame"><img src="assets/shot-legendary-glow.webp" alt="A legendary Shoulder drop glowing on the dungeon floor" width="540" height="810" loading="lazy" decoding="async"></div>
+        <figcaption>EPIC &amp; LEGENDARY LOOT GLOWS</figcaption>
+      </figure>
+      <figure class="phone">
+        <div class="phone-frame"><img src="assets/shot-gear.webp" alt="The gear screen with the Blaze hero and equipped items" width="540" height="810" loading="lazy" decoding="async"></div>
+        <figcaption>EQUIP THE LOOT. GROW STRONGER</figcaption>
+      </figure>
+      <figure class="phone">
+        <div class="phone-frame"><img src="assets/shot-town.webp" alt="The town with houses, gardens and the Equip best and Enter dungeon buttons" width="540" height="810" loading="lazy" decoding="async"></div>
+        <figcaption>A WARMER TOWN TO COME HOME TO</figcaption>
+      </figure>
+      </div>
+    </section>
+    <figure class="scene"><img src="assets/scene-boss.webp" alt="Pixel art of the four heroes, a knight, a ranger, a wizard and a healer, facing a large crystal golem in a cave with blue crystals" width="1100" height="619" loading="lazy" decoding="async"></figure>
+    <div class="divider" role="presentation"><img src="assets/divider.webp" alt="" width="1000" height="163" loading="lazy" decoding="async"></div>
+    <section>
+      <h2>What the game is</h2>
+      <div class="cards">
+        <div class="card"><img class="card-icon" src="assets/icon-party.webp" alt="Pixel art icon of a golden party banner with four hero emblems" width="96" height="96" loading="lazy" decoding="async"><h3>Build your party</h3><p>Pick classic fantasy roles: tank, healer and damage. The game has 10 classes and 31 hero specs to discover.</p></div>
+        <div class="card"><img class="card-icon" src="assets/icon-sword.webp" alt="Pixel art icon of a sword striking with a burst of sparks" width="96" height="96" loading="lazy" decoding="async"><h3>Idle progress, real combat</h3><p>The party fights on its own on screen, and the same fight keeps going while you are away. Tap the fist to lend a hand.</p></div>
+        <div class="card"><img class="card-icon" src="assets/icon-chest.webp" alt="Pixel art icon of a golden treasure chest overflowing with coins and gear" width="96" height="96" loading="lazy" decoding="async"><h3>Gear up and go deeper</h3><p>Equip, merge and craft gear. Fight through 15 caves, then take on endgame modes at level 100.</p></div>
+      </div>
+    </section>
+    <figure class="scene"><img src="assets/scene-loot.webp" alt="Pixel art of an open treasure chest full of gold in a dungeon, with a glowing purple sword and a glowing golden armor floating above it" width="1100" height="619" loading="lazy" decoding="async"></figure>
+    <div class="divider" role="presentation"><img src="assets/divider.webp" alt="" width="1000" height="163" loading="lazy" decoding="async"></div>
+    <figure class="scene"><img src="assets/scene-town.webp" alt="Pixel art of the town at dusk with a stone castle, a forge, an inn, a market stall, a well and townsfolk on cobblestone paths" width="1100" height="619" loading="lazy" decoding="async"></figure>
+    <section>
+      <h2>Latest</h2>
+      <p>Version <strong>1.16.0</strong> is out (Dec 6, 2026). It adds a guided tour of town and the cave and a warmer, busier town. <a href="patch-notes.html">Read the patch notes</a> or see the <a href="news.html">news</a>.</p>
+      <p>Wondering what is next? The <a href="roadmap.html">roadmap</a> lists our plans. Questions or feedback? Visit the <a href="contact.html">contact page</a> or join us on <a href="https://discord.gg/YMz5ZMkEG9">Discord</a>.</p>
+    </section>
   </main>
+  <footer>
+    <p>Idle Party is made by Cognifox Studio, an independent game studio.</p>
+    <p><a href="https://play.google.com/store/apps/details?id=com.idleparty.app">Google Play</a> · <a href="https://discord.gg/YMz5ZMkEG9">Discord</a> · <a href="mailto:cognifoxstudio@gmail.com">cognifoxstudio@gmail.com</a> · <a href="privacy.html">Privacy</a></p>
+    <p>&copy; 2026 Cognifox Studio</p>
+  </footer>
 </body>
 </html>
